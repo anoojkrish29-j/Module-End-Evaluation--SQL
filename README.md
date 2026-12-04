@@ -23,8 +23,8 @@ The project uses an e-commerce customer churn dataset containing customer detail
 - Renamed columns
   - PreferedOrderCat to PreferredOrderCat
   - HourSpendOnApp to HoursSpentOnApp
-- Created a new column `ComplaintReceived` to display complaint status as Yes or No.
-- Created a new column `ChurnStatus` to classify customers as Churned or Active.
+- Created a new column ComplaintReceived to display complaint status as Yes or No.
+- Created a new column ChurnStatus to classify customers as Churned or Active.
 - Removed the original Churn and Complain columns after creating the new descriptive columns.
 
 ### Data Exploration and Analysis
@@ -48,7 +48,7 @@ Performed SQL queries to analyse customer behaviour and identify patterns, inclu
 16. Customer distribution by warehouse distance category and churn status.
 17. Married customers from City Tier 1 whose order count is above the overall average.
 
-- Created a separate `customer_returns` table.
+- Created a separate customer_returns table.
 - Added return records with ReturnID, CustomerID, ReturnDate, and RefundAmount.
 - Used an INNER JOIN to combine customer details with return records.
 - Filtered the results to identify churned customers who had also raised complaints.
